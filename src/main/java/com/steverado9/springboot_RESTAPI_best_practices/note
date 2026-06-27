@@ -1,0 +1,13 @@
+    Spring Boot REST API Best Practices
+1)Use consistent and restful resource naming i.e always use plural when naming the url.
+2)always return the correct http status code. eg 201 for created.
+ResponseEntity<?>: means the response entity can return any datatype.
+3)Use DTOs- Data transfer object.: Never expose your entity in the controller.
+4)Use bean validation.
+use @NotBlank for the dto field
+use @Valid for the request body in the controller
+5)Use pagination when returning lots of data
+pagination is used to limit the request that a use requests.
+6)Always throw exceptions in the service
+If there are a bunch of exception, create a global exception class
+7)Version your API
